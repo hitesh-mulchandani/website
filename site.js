@@ -17,19 +17,3 @@
     });
   }
 }
-// Home page lift panel: lights the button for the floor in view.
-{
-  const lift = document.querySelector('.lift');
-  if (lift) {
-    const floors = [...document.querySelectorAll('.floor')];
-    const mark = () => {
-      const mid = innerHeight / 2;
-      const now = floors.find(f => { const b = f.getBoundingClientRect(); return b.top <= mid && b.bottom > mid; });
-      lift.classList.toggle('on', !!now);
-      lift.querySelectorAll('a').forEach(a => {
-        if (now && a.hash === '#' + now.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
-      });
-    };
-    addEventListener('scroll', mark, { passive: true }); addEventListener('resize', mark); mark();
-  }
-}
