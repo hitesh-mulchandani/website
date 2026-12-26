@@ -37,6 +37,8 @@ img,svg{max-width:100%}[hidden]{display:none!important}
 .roof .txt{display:grid;gap:22px;justify-items:start}
 @media(max-width:900px){.roof{min-height:0;padding-bottom:300px}.sky{height:330px}}
 
+@media(min-width:901px) and (max-width:1240px){.sky{height:440px}}
+
 /* Home: the floors */
 .floor{padding:clamp(36px,4.6vw,64px) var(--gut) 0;border-bottom:16px solid var(--ink);color:var(--ink)}
 .floor .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);align-items:end}
@@ -100,7 +102,10 @@ audio,video,iframe{width:100%;border:0}.watch{aspect-ratio:16/9}
 /* Ground floor and footer */
 .ground{background:var(--deep);color:#fff;padding:clamp(44px,5vw,72px) var(--gut) 0;border-bottom:16px solid var(--ink)}
 .ground .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(28px,5vw,80px);align-items:end}
-.ground a.big{font-size:clamp(20px,2.4vw,27px);font-weight:700;overflow-wrap:anywhere;justify-self:start}
+.reach{display:grid;gap:12px;margin-top:8px}
+.reach a{display:flex;align-items:center;gap:16px;max-width:420px;padding:8px 16px 8px 8px;background:var(--ink);text-decoration:none}
+.reach svg{width:52px;height:52px;flex:none}.reach span{display:grid;line-height:1.35;overflow-wrap:anywhere}.reach b{font-size:18px}
+.reach a:hover{background:#fff;color:var(--ink)}.reach a:focus-visible{outline-color:var(--butter)}
 @media(max-width:760px){.ground .in{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--ink);color:#fff;padding:14px var(--gut) 30px;font-size:15px}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
