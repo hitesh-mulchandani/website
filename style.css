@@ -112,7 +112,7 @@ audio,video,iframe{width:100%;border:0}.watch{aspect-ratio:16/9}
 /* Contact and footer */
 .ground{background:var(--deep);color:#fff;padding:0 var(--gut);border-bottom:4px solid var(--ink)}
 .ground .in{display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
-.ground .words{display:grid;gap:10px;padding:26px 0 18px}.ground .room{flex:none;width:220px}
+.ground .words p{max-width:88ch;text-wrap:balance}.ground .words{display:grid;gap:10px;padding:26px 0 18px}.ground .room{flex:none;width:220px}
 @media(max-width:600px){.ground .room{display:none}}
 footer{background:var(--ink);color:#c4d3d2;padding:12px var(--gut);font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
