@@ -81,6 +81,7 @@ img,svg{max-width:100%}[hidden]{display:none!important}.room{display:block;width
 .areas dt{font-weight:700}.areas dd{margin:4px 0 0;color:var(--soft)}
 .badges{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .badges li{display:grid;place-items:center;width:84px;height:84px;border:1px solid var(--line);background:#fff}
+.badges .txt{place-content:center;text-align:center;font-size:12px;line-height:1.25;padding:4px}.badges .txt b{font-size:14px}
 .badges img{display:block;width:58px;height:58px}.badges .wide{width:72px;height:auto}
 .more{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600}.more a{display:inline-flex;align-items:center;min-height:40px}
 @media(max-width:700px){.intro{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.areas{grid-template-columns:minmax(0,1fr)}}
