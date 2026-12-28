@@ -17,3 +17,11 @@
     });
   }
 }
+
+// Cloudflare Web Analytics. Counts visits without cookies, on the live site only.
+if (/(^|\.)hiteshmulchandani\.com$/.test(location.hostname)) {
+  const s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js?token=213f453ba160432d94b9bdad56608cf5';
+  document.body.append(s);
+}
