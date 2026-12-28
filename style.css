@@ -115,7 +115,8 @@ audio,video,iframe{width:100%;border:0}.watch{aspect-ratio:16/9}
 .ground .words p{max-width:88ch;text-wrap:balance}.ground .words{display:grid;gap:10px;padding:26px 0 18px}.ground .room{flex:none;width:220px}
 @media(max-width:600px){.ground .room{display:none}}
 footer{background:var(--ink);color:#c4d3d2;padding:12px var(--gut);font-size:14px}
-footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+footer{line-height:1.5}footer .in{display:flex;gap:8px 48px;justify-content:space-between;align-items:flex-end}footer p{max-width:96ch;text-wrap:pretty}footer span{flex:none}
+@media(max-width:760px){footer .in{display:grid}}
 .printonly{display:none}
 @media print{@page{size:letter;margin:.6in}body{font-size:10.4pt;line-height:1.38}.top,.ground,footer,.head .room,.btns,.skip{display:none!important}
 .head{background:none!important;border:0;padding:0}.head .in,.cv{display:block}.words{gap:4pt;padding:0 0 8pt}.head .words p{font-size:10.4pt;max-width:none}.band{padding:0}
